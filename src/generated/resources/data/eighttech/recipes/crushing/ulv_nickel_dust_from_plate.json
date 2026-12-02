@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:plates/nickel"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:nickel_dust"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "values": [
+    "eighttech:iron_casing",
+    "eighttech:iron_hull",
+    "eighttech:copper_casing",
+    "eighttech:copper_hull",
+    "eighttech:tin_block",
+    "eighttech:tin_casing",
+    "eighttech:tin_hull",
+    "eighttech:zinc_casing",
+    "eighttech:zinc_hull",
+    "eighttech:nickel_block",
+    "eighttech:nickel_casing",
+    "eighttech:nickel_hull",
+    "eighttech:lead_block",
+    "eighttech:lead_casing",
+    "eighttech:lead_hull",
+    "eighttech:silver_block",
+    "eighttech:silver_casing",
+    "eighttech:silver_hull",
+    "eighttech:gold_casing",
+    "eighttech:gold_hull",
+    "eighttech:bronze_block",
+    "eighttech:bronze_casing",
+    "eighttech:bronze_hull",
+    "eighttech:brass_casing",
+    "eighttech:brass_hull"
+  ]
+}

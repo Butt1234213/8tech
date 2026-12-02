@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_casing",
+    "eighttech:test_color_material_casing",
+    "eighttech:iron_casing",
+    "eighttech:copper_casing",
+    "eighttech:tin_casing",
+    "eighttech:zinc_casing",
+    "eighttech:nickel_casing",
+    "eighttech:lead_casing",
+    "eighttech:silver_casing",
+    "eighttech:gold_casing",
+    "eighttech:bronze_casing",
+    "eighttech:brass_casing",
+    "eighttech:tungsten_carbide_casing"
+  ]
+}

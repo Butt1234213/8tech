@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:glowstone",
+    "eighttech:test_material_block",
+    "eighttech:test_color_material_block",
+    "eighttech:tin_block",
+    "eighttech:nickel_block",
+    "eighttech:lead_block",
+    "eighttech:silver_block",
+    "eighttech:bronze_block",
+    "eighttech:tungsten_carbide_block"
+  ]
+}

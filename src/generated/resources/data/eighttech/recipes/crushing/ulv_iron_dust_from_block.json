@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/iron"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "item": "eighttech:iron_dust"
+    }
+  ]
+}

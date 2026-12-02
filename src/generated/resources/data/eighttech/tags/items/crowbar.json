@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_crowbar",
+    "eighttech:test_color_material_crowbar",
+    "eighttech:iron_crowbar",
+    "eighttech:copper_crowbar",
+    "eighttech:tin_crowbar",
+    "eighttech:zinc_crowbar",
+    "eighttech:nickel_crowbar",
+    "eighttech:lead_crowbar",
+    "eighttech:silver_crowbar",
+    "eighttech:gold_crowbar",
+    "eighttech:bronze_crowbar",
+    "eighttech:brass_crowbar",
+    "eighttech:tungsten_carbide_crowbar"
+  ]
+}

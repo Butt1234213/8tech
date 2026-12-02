@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:dense_plates/copper"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:copper_dust"
+    }
+  ]
+}

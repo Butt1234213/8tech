@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:small_gears/silver"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "eighttech:silver_dust"
+    }
+  ]
+}

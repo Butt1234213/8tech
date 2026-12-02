@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/copper"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "item": "eighttech:copper_dust"
+    }
+  ]
+}

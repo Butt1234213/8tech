@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:dense_plates/brass"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:brass_dust"
+    }
+  ]
+}

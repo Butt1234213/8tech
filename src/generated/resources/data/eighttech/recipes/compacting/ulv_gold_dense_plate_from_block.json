@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/gold"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:gold_dense_plate"
+    }
+  ]
+}

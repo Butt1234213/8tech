@@ -1,0 +1,18 @@
+{
+  "multipart": [
+    { "apply": { "model": "eighttech:block/material/hull" } },
+    { "when": { "north_open": "false" }, "apply": { "model": "eighttech:block/material/hull_sheet" } },
+    { "when": { "east_open": "false" },  "apply": { "model": "eighttech:block/material/hull_sheet", "y": 90 } },
+    { "when": { "south_open": "false" }, "apply": { "model": "eighttech:block/material/hull_sheet", "y": 180 } },
+    { "when": { "west_open": "false" },  "apply": { "model": "eighttech:block/material/hull_sheet", "y": 270 } },
+    { "when": { "up_open": "false" },    "apply": { "model": "eighttech:block/material/hull_sheet", "x": 270 } },
+    { "when": { "down_open": "false" },  "apply": { "model": "eighttech:block/material/hull_sheet", "x": 90 } },
+
+    { "when": { "north_open": "true", "north_pane": "true" }, "apply": { "model": "eighttech:block/material/hull_glass_pane" } },
+    { "when": { "east_open": "true", "east_pane": "true" },  "apply": { "model": "eighttech:block/material/hull_glass_pane", "y": 90 } },
+    { "when": { "south_open": "true", "south_pane": "true" }, "apply": { "model": "eighttech:block/material/hull_glass_pane", "y": 180 } },
+    { "when": { "west_open": "true", "west_pane": "true" },  "apply": { "model": "eighttech:block/material/hull_glass_pane", "y": 270 } },
+    { "when": { "up_open": "true", "up_pane": "true" },    "apply": { "model": "eighttech:block/material/hull_glass_pane", "x": 270 } },
+    { "when": { "down_open": "true", "down_pane": "true" },  "apply": { "model": "eighttech:block/material/hull_glass_pane", "x": 90 } }
+  ]
+}

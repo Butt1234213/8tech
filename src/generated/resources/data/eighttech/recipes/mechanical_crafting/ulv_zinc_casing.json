@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": true,
+  "key": {
+    "#": {
+      "tag": "forge:plates/zinc"
+    },
+    "_": {
+      "tag": "forge:sheets/zinc"
+    }
+  },
+  "pattern": [
+    "#__#",
+    "_  _",
+    "_  _",
+    "#__#"
+  ],
+  "result": {
+    "item": "eighttech:zinc_casing"
+  }
+}

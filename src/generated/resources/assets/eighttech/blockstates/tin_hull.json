@@ -1,0 +1,176 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_sheet",
+        "x": 90
+      },
+      "when": {
+        "down": "closed"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_glass_pane",
+        "x": 90
+      },
+      "when": {
+        "down": "pane"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_screen",
+        "x": 90
+      },
+      "when": {
+        "down": "screen"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_sheet",
+        "x": 270
+      },
+      "when": {
+        "up": "closed"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_glass_pane",
+        "x": 270
+      },
+      "when": {
+        "up": "pane"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_screen",
+        "x": 270
+      },
+      "when": {
+        "up": "screen"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_sheet"
+      },
+      "when": {
+        "north": "closed"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_glass_pane"
+      },
+      "when": {
+        "north": "pane"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_screen"
+      },
+      "when": {
+        "north": "screen"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_sheet",
+        "y": 180
+      },
+      "when": {
+        "south": "closed"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_glass_pane",
+        "y": 180
+      },
+      "when": {
+        "south": "pane"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_screen",
+        "y": 180
+      },
+      "when": {
+        "south": "screen"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_sheet",
+        "y": 270
+      },
+      "when": {
+        "west": "closed"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_glass_pane",
+        "y": 270
+      },
+      "when": {
+        "west": "pane"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_screen",
+        "y": 270
+      },
+      "when": {
+        "west": "screen"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_sheet",
+        "y": 90
+      },
+      "when": {
+        "east": "closed"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_glass_pane",
+        "y": 90
+      },
+      "when": {
+        "east": "pane"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/material/hull/hull_screen",
+        "y": 90
+      },
+      "when": {
+        "east": "screen"
+      }
+    },
+    {
+      "apply": {
+        "model": "eighttech:block/pipe/pipe_core"
+      },
+      "when": {
+        "encased": "ulv_fluid_pipe"
+      }
+    }
+  ]
+}

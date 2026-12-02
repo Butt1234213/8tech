@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/copper"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:copper_dense_plate"
+    }
+  ]
+}

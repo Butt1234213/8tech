@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:gears/tin"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:tin_dust"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:gears/gold"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:gold_dust"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:gears/iron"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:iron_dust"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/nickel"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:nickel_dense_plate"
+    }
+  ]
+}

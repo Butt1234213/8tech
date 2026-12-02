@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": true,
+  "key": {
+    "#": {
+      "tag": "forge:plates/copper"
+    },
+    "_": {
+      "tag": "forge:sheets/copper"
+    }
+  },
+  "pattern": [
+    "#__#",
+    "_  _",
+    "_  _",
+    "#__#"
+  ],
+  "result": {
+    "item": "eighttech:copper_casing"
+  }
+}

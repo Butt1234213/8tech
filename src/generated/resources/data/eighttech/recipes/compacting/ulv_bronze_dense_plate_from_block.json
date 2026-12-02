@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/bronze"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:bronze_dense_plate"
+    }
+  ]
+}

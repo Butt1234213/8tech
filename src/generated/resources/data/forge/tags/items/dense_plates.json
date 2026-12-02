@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_dense_plate",
+    "eighttech:test_color_material_dense_plate",
+    "eighttech:iron_dense_plate",
+    "eighttech:copper_dense_plate",
+    "eighttech:tin_dense_plate",
+    "eighttech:zinc_dense_plate",
+    "eighttech:nickel_dense_plate",
+    "eighttech:lead_dense_plate",
+    "eighttech:silver_dense_plate",
+    "eighttech:gold_dense_plate",
+    "eighttech:bronze_dense_plate",
+    "eighttech:brass_dense_plate",
+    "eighttech:tungsten_carbide_dense_plate"
+  ]
+}

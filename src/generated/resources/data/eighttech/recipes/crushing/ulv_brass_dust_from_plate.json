@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:plates/brass"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:brass_dust"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "eighttech:test_material_ingot",
+    "eighttech:test_color_material_ingot",
+    "eighttech:tin_ingot",
+    "eighttech:nickel_ingot",
+    "eighttech:lead_ingot",
+    "eighttech:silver_ingot",
+    "eighttech:bronze_ingot",
+    "eighttech:tungsten_carbide_ingot"
+  ]
+}

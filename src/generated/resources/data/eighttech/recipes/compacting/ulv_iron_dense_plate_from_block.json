@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/iron"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:iron_dense_plate"
+    }
+  ]
+}

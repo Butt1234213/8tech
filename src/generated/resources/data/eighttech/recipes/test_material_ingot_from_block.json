@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "eighttech:test_material_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "eighttech:test_material_ingot"
+  }
+}

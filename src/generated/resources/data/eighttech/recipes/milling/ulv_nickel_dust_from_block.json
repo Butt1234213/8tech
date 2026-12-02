@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/nickel"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "item": "eighttech:nickel_dust"
+    }
+  ]
+}

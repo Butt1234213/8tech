@@ -1,0 +1,13 @@
+{
+  "values": [
+    "eighttech:test_material_ingot",
+    "eighttech:test_material_plate",
+    "eighttech:test_material_dense_plate",
+    "eighttech:test_material_sheet",
+    "eighttech:test_material_rod",
+    "eighttech:test_material_gear",
+    "eighttech:test_material_small_gear",
+    "eighttech:test_material_dust",
+    "eighttech:test_material_crowbar"
+  ]
+}

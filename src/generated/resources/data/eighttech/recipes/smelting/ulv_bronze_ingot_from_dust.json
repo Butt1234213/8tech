@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "eighttech:bronze_dust"
+  },
+  "result": "eighttech:bronze_ingot"
+}

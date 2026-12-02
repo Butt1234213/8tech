@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_hull",
+    "eighttech:test_color_material_hull",
+    "eighttech:iron_hull",
+    "eighttech:copper_hull",
+    "eighttech:tin_hull",
+    "eighttech:zinc_hull",
+    "eighttech:nickel_hull",
+    "eighttech:lead_hull",
+    "eighttech:silver_hull",
+    "eighttech:gold_hull",
+    "eighttech:bronze_hull",
+    "eighttech:brass_hull",
+    "eighttech:tungsten_carbide_hull"
+  ]
+}

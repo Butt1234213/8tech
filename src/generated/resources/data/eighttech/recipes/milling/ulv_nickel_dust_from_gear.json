@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:gears/nickel"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:nickel_dust"
+    }
+  ]
+}

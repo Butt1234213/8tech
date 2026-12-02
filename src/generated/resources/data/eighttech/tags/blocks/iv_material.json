@@ -1,0 +1,10 @@
+{
+  "values": [
+    "eighttech:test_color_material_block",
+    "eighttech:test_color_material_casing",
+    "eighttech:test_color_material_hull",
+    "eighttech:tungsten_carbide_block",
+    "eighttech:tungsten_carbide_casing",
+    "eighttech:tungsten_carbide_hull"
+  ]
+}

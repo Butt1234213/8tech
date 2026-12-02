@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:small_gears/copper"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "eighttech:copper_dust"
+    }
+  ]
+}

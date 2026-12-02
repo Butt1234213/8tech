@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:gears/brass"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:brass_dust"
+    }
+  ]
+}

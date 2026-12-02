@@ -1,0 +1,19 @@
+{
+  "values": [
+    "eighttech:test_material_sheet",
+    "eighttech:test_color_material_sheet",
+    "eighttech:iron_sheet",
+    "eighttech:copper_sheet",
+    "eighttech:tin_sheet",
+    "eighttech:zinc_sheet",
+    "eighttech:nickel_sheet",
+    "eighttech:lead_sheet",
+    "eighttech:silver_sheet",
+    "eighttech:gold_sheet",
+    "eighttech:redstone_sheet",
+    "eighttech:glowstone_sheet",
+    "eighttech:bronze_sheet",
+    "eighttech:brass_sheet",
+    "eighttech:tungsten_carbide_sheet"
+  ]
+}

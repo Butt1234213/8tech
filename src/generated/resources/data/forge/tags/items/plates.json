@@ -1,0 +1,13 @@
+{
+  "values": [
+    "eighttech:test_material_plate",
+    "eighttech:test_color_material_plate",
+    "eighttech:tin_plate",
+    "eighttech:zinc_plate",
+    "eighttech:nickel_plate",
+    "eighttech:lead_plate",
+    "eighttech:silver_plate",
+    "eighttech:bronze_plate",
+    "eighttech:tungsten_carbide_plate"
+  ]
+}

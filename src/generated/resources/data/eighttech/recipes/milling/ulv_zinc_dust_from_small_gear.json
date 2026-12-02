@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:small_gears/zinc"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "eighttech:zinc_dust"
+    }
+  ]
+}

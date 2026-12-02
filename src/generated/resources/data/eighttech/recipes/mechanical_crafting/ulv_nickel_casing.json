@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": true,
+  "key": {
+    "#": {
+      "tag": "forge:plates/nickel"
+    },
+    "_": {
+      "tag": "forge:sheets/nickel"
+    }
+  },
+  "pattern": [
+    "#__#",
+    "_  _",
+    "_  _",
+    "#__#"
+  ],
+  "result": {
+    "item": "eighttech:nickel_casing"
+  }
+}

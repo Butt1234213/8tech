@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": true,
+  "key": {
+    "#": {
+      "tag": "forge:plates/bronze"
+    },
+    "_": {
+      "tag": "forge:sheets/bronze"
+    }
+  },
+  "pattern": [
+    "#__#",
+    "_  _",
+    "_  _",
+    "#__#"
+  ],
+  "result": {
+    "item": "eighttech:bronze_casing"
+  }
+}

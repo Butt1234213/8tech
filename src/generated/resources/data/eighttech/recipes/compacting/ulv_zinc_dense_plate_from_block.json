@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/zinc"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:zinc_dense_plate"
+    }
+  ]
+}

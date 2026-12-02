@@ -1,0 +1,22 @@
+{
+  "values": [
+    "eighttech:test_color_material_ingot",
+    "eighttech:test_color_material_plate",
+    "eighttech:test_color_material_dense_plate",
+    "eighttech:test_color_material_sheet",
+    "eighttech:test_color_material_rod",
+    "eighttech:test_color_material_gear",
+    "eighttech:test_color_material_small_gear",
+    "eighttech:test_color_material_dust",
+    "eighttech:test_color_material_crowbar",
+    "eighttech:tungsten_carbide_ingot",
+    "eighttech:tungsten_carbide_plate",
+    "eighttech:tungsten_carbide_dense_plate",
+    "eighttech:tungsten_carbide_sheet",
+    "eighttech:tungsten_carbide_rod",
+    "eighttech:tungsten_carbide_gear",
+    "eighttech:tungsten_carbide_small_gear",
+    "eighttech:tungsten_carbide_dust",
+    "eighttech:tungsten_carbide_crowbar"
+  ]
+}

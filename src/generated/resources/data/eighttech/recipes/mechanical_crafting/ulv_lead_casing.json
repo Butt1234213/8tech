@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": true,
+  "key": {
+    "#": {
+      "tag": "forge:plates/lead"
+    },
+    "_": {
+      "tag": "forge:sheets/lead"
+    }
+  },
+  "pattern": [
+    "#__#",
+    "_  _",
+    "_  _",
+    "#__#"
+  ],
+  "result": {
+    "item": "eighttech:lead_casing"
+  }
+}

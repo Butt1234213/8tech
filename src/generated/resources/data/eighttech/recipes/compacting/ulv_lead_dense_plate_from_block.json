@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/lead"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:lead_dense_plate"
+    }
+  ]
+}

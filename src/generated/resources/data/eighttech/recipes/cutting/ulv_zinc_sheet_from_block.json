@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/zinc"
+    }
+  ],
+  "results": [
+    {
+      "count": 12,
+      "item": "eighttech:zinc_sheet"
+    }
+  ]
+}

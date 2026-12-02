@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_rod",
+    "eighttech:test_color_material_rod",
+    "eighttech:iron_rod",
+    "eighttech:copper_rod",
+    "eighttech:tin_rod",
+    "eighttech:zinc_rod",
+    "eighttech:nickel_rod",
+    "eighttech:lead_rod",
+    "eighttech:silver_rod",
+    "eighttech:gold_rod",
+    "eighttech:bronze_rod",
+    "eighttech:brass_rod",
+    "eighttech:tungsten_carbide_rod"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_dust",
+    "eighttech:test_color_material_dust",
+    "eighttech:iron_dust",
+    "eighttech:copper_dust",
+    "eighttech:tin_dust",
+    "eighttech:zinc_dust",
+    "eighttech:nickel_dust",
+    "eighttech:lead_dust",
+    "eighttech:silver_dust",
+    "eighttech:gold_dust",
+    "eighttech:bronze_dust",
+    "eighttech:brass_dust",
+    "eighttech:tungsten_carbide_dust"
+  ]
+}

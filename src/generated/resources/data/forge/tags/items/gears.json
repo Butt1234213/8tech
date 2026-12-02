@@ -1,0 +1,17 @@
+{
+  "values": [
+    "eighttech:test_material_gear",
+    "eighttech:test_color_material_gear",
+    "eighttech:iron_gear",
+    "eighttech:copper_gear",
+    "eighttech:tin_gear",
+    "eighttech:zinc_gear",
+    "eighttech:nickel_gear",
+    "eighttech:lead_gear",
+    "eighttech:silver_gear",
+    "eighttech:gold_gear",
+    "eighttech:bronze_gear",
+    "eighttech:brass_gear",
+    "eighttech:tungsten_carbide_gear"
+  ]
+}

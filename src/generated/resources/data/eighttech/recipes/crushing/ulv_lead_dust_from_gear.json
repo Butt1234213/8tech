@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:gears/lead"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "eighttech:lead_dust"
+    }
+  ]
+}

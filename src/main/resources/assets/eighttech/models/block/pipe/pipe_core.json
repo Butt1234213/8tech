@@ -1,0 +1,21 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"all": "create:block/pipes",
+		"particle": "create:block/pipes"
+	},
+	"elements": [
+		{
+			"from": [4, 4, 4],
+			"to": [12, 12, 12],
+			"faces": {
+				"north": {"uv": [1, 11, 6, 16], "texture": "#all"},
+				"east": {"uv": [1, 11, 6, 16], "texture": "#all"},
+				"south": {"uv": [1, 11, 6, 16], "texture": "#all"},
+				"west": {"uv": [1, 11, 6, 16], "texture": "#all"},
+				"up": {"uv": [1, 11, 6, 16], "texture": "#all"},
+				"down": {"uv": [1, 11, 6, 16], "texture": "#all"}
+			}
+		}
+	]
+}

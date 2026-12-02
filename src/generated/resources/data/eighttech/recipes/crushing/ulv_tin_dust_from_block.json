@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/tin"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "item": "eighttech:tin_dust"
+    }
+  ]
+}

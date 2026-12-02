@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "forge:plates/gold"
+    }
+  ],
+  "results": [
+    {
+      "item": "eighttech:gold_dust"
+    }
+  ]
+}

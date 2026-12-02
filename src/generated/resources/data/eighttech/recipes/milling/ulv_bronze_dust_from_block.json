@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/bronze"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "item": "eighttech:bronze_dust"
+    }
+  ]
+}
