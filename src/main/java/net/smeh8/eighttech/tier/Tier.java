@@ -1,6 +1,6 @@
 package net.smeh8.eighttech.tier;
 
-public enum VoltageTier {
+public enum Tier {
     ULV,
     LV,
     MV,

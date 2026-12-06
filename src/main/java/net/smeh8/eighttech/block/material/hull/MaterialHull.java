@@ -41,6 +41,8 @@ import net.minecraftforge.common.util.LazyOptional;
 import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.ItemStackHandler;
 import net.minecraftforge.network.NetworkHooks;
+import net.smeh8.eighttech.item.material.tool.MaterialCrowbar;
+import net.smeh8.eighttech.rendering.IGridHighlightable;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -48,14 +50,14 @@ import net.smeh8.eighttech.material.Material;
 import net.smeh8.eighttech.screen.material.hull.MaterialHullMenu;
 import net.smeh8.eighttech.item.AllItems;
 import net.smeh8.eighttech.screen.material.hull.ScreenMenu;
-import net.smeh8.eighttech.tier.VoltageTier;
+import net.smeh8.eighttech.tier.Tier;
 
 import java.util.EnumMap;
 import java.util.EnumSet;
 import java.util.List;
 import java.util.Map;
 
-public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<MaterialHull.Entity> {
+public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<MaterialHull.Entity>, IGridHighlightable {
     private final Material material;
 
     public static class HullProperties {
@@ -210,7 +212,7 @@ public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<Ma
                     return encaseResult;
                 }
 
-                MenuProvider tieredScreenProvider = hullEntity.createTieredScreenMenuProvider(VoltageTier.ULV);
+                MenuProvider tieredScreenProvider = hullEntity.createTieredScreenMenuProvider(Tier.ULV);
 
                 if (pPlayer.isCrouching()) {
                     NetworkHooks.openScreen((ServerPlayer)pPlayer, hullEntity, buf -> {
@@ -242,6 +244,12 @@ public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<Ma
             return result;
         }
         return IWrenchable.super.onWrenched(state, context);
+    }
+
+    @Override
+    public boolean shouldRenderGrid(Player player, BlockPos pos, BlockState state, ItemStack held) {
+        //temp
+        return held.getItem() instanceof MaterialCrowbar;
     }
 
     @Override
@@ -505,7 +513,7 @@ public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<Ma
             ) : null;
         }
 
-        public @Nullable AbstractContainerMenu createTieredScreenMenu(int pContainerId, @NotNull Inventory pPlayerInventory, @NotNull Player pPlayer, VoltageTier tier) {
+        public @Nullable AbstractContainerMenu createTieredScreenMenu(int pContainerId, @NotNull Inventory pPlayerInventory, @NotNull Player pPlayer, Tier tier) {
             return this.material.screenMenuRegistry != null ? new ScreenMenu(
                     this.material.screenMenuRegistry.get(tier).get(),
                     pContainerId,
@@ -516,7 +524,7 @@ public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<Ma
                     this.lastInteractedSide
             ) : null;
         }
-        public MenuProvider createTieredScreenMenuProvider(VoltageTier tier) {
+        public MenuProvider createTieredScreenMenuProvider(Tier tier) {
             return new SimpleMenuProvider(
                     (pContainerId, pPlayerInventory, pPlayer) -> createTieredScreenMenu(
                             pContainerId, pPlayerInventory, pPlayer, tier

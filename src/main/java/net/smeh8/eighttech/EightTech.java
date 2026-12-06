@@ -10,7 +10,7 @@ import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.smeh8.eighttech.block.material.hull.HullBakedModel;
+import net.smeh8.eighttech.rendering.HullBakedModel;
 import net.smeh8.eighttech.compat.RegistratePlugin;
 import org.slf4j.Logger;
 
@@ -24,9 +24,7 @@ import java.util.function.Supplier;
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(EightTech.MOD_ID)
 public class EightTech  {
-    // Define mod id in a common place for everything to reference
     public static final String MOD_ID = "eighttech";
-    // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
     // Hook into the Create Registrate library
     public static final Supplier<CreateRegistrate> REGISTRATE = Suppliers.memoize(() -> CreateRegistrate.create(MOD_ID));

@@ -1,4 +1,4 @@
-package net.smeh8.eighttech.block.material.hull;
+package net.smeh8.eighttech.rendering;
 
 import com.simibubi.create.AllPartialModels;
 import com.simibubi.create.content.fluids.FluidTransportBehaviour;
@@ -12,6 +12,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.client.ChunkRenderTypeSet;
 import net.minecraftforge.client.model.BakedModelWrapper;
 import net.minecraftforge.client.model.data.ModelData;
+import net.smeh8.eighttech.block.material.hull.EncasedHull;
+import net.smeh8.eighttech.block.material.hull.MaterialHull;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 

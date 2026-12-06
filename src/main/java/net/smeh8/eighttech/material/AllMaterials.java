@@ -9,7 +9,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 
 import net.smeh8.eighttech.element.Compound;
 import net.smeh8.eighttech.element.Element;
-import net.smeh8.eighttech.tier.VoltageTier;
+import net.smeh8.eighttech.tier.Tier;
 import net.smeh8.eighttech.utils.BlockOrItemVariant;
 import net.smeh8.eighttech.utils.MapFix;
 
@@ -42,14 +42,14 @@ public class AllMaterials {
                         Map.entry(new Compound.ElementVal(Element.Manganese), 1),
                         Map.entry(new Compound.ElementVal(Element.Chromium), 1)
                 )),
-                new MaterialProperties().set_hasAll(true).set_tier(VoltageTier.HV)
+                new MaterialProperties().set_hasAll(true).set_tier(Tier.HV)
         );
         TEST_COLOR_MATERIAL = new Material("test_color_material", "Test Color Material",
                 new Compound(MapFix.ordered_mapOfEntries(
                          Map.entry(new Compound.ElementVal(Element.Tungsten), 1),
                          Map.entry(new Compound.ElementVal(Element.Aluminum), 2)
                 )),
-                new MaterialProperties().set_color(0x34BF49).set_hasAll(true).set_tier(VoltageTier.IV)
+                new MaterialProperties().set_color(0x34BF49).set_hasAll(true).set_tier(Tier.IV)
         );
 
         IRON = new Material("iron", "Iron",
@@ -73,7 +73,7 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xD8D8D8).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xD8D8D8).set_hasAll(true).set_tier(Tier.ULV)
         );
         COPPER = new Material("copper", "Copper",
                 new Compound(MapFix.ordered_mapOfEntries(
@@ -96,13 +96,13 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xE77B57).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xE77B57).set_hasAll(true).set_tier(Tier.ULV)
         );
         TIN = new Material("tin", "Tin",
                 new Compound(MapFix.ordered_mapOfEntries(
                         Map.entry(new Compound.ElementVal(Element.Tin), 1)
                 )),
-                new MaterialProperties().set_color(0xAACFE6).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xAACFE6).set_hasAll(true).set_tier(Tier.ULV)
         );
         ZINC = new Material("zinc", "Zinc",
                 new Compound(MapFix.ordered_mapOfEntries(
@@ -120,25 +120,25 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xCEFFDA).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xCEFFDA).set_hasAll(true).set_tier(Tier.ULV)
         );
         NICKEL = new Material("nickel", "Nickel",
                 new Compound(MapFix.ordered_mapOfEntries(
                         Map.entry(new Compound.ElementVal(Element.Nickel), 1)
                 )),
-                new MaterialProperties().set_color(0xB0A075).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xB0A075).set_hasAll(true).set_tier(Tier.ULV)
         );
         LEAD = new Material("lead", "Lead",
                 new Compound(MapFix.ordered_mapOfEntries(
                         Map.entry(new Compound.ElementVal(Element.Lead), 1)
                 )),
-                new MaterialProperties().set_color(0x575E79).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0x575E79).set_hasAll(true).set_tier(Tier.ULV)
         );
         SILVER = new Material("silver", "Silver",
                 new Compound(MapFix.ordered_mapOfEntries(
                         Map.entry(new Compound.ElementVal(Element.Silver), 1)
                 )),
-                new MaterialProperties().set_color(0xB3BEC9).set_hasAll(true).set_sprite(MaterialProperties.MaterialSprite.Shiny).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xB3BEC9).set_hasAll(true).set_sprite(MaterialProperties.MaterialSprite.Shiny).set_tier(Tier.ULV)
         );
         GOLD = new Material("gold", "Gold",
                 new Compound(MapFix.ordered_mapOfEntries(
@@ -161,7 +161,7 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xFDF55F).set_hasAll(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xFDF55F).set_hasAll(true).set_tier(Tier.ULV)
         );
         REDSTONE = new Material("redstone", "Redstone",
                 new Compound(MapFix.ordered_mapOfEntries(
@@ -189,7 +189,7 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xB81818).set_hasIngot(false).set_hasSheet(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xB81818).set_hasIngot(false).set_hasSheet(true).set_tier(Tier.ULV)
         );
         GLOWSTONE = new Material("glowstone", "Glowstone",
                 new Compound(MapFix.ordered_mapOfEntries(
@@ -207,14 +207,14 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xFFE380).set_hasIngot(false).set_hasSheet(true).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xFFE380).set_hasIngot(false).set_hasSheet(true).set_tier(Tier.ULV)
         );
         BRONZE = new Material("bronze", "Bronze",
                 new Compound(MapFix.ordered_mapOfEntries(
                         Map.entry(new Compound.ElementVal(Element.Tin), 1),
                         Map.entry(new Compound.ElementVal(Element.Copper), 3)
                 )),
-                new MaterialProperties().set_color(0xF4AA2E).set_hasAll(true).set_sprite(MaterialProperties.MaterialSprite.Shiny).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xF4AA2E).set_hasAll(true).set_sprite(MaterialProperties.MaterialSprite.Shiny).set_tier(Tier.ULV)
         );
         BRASS = new Material("brass", "Brass",
                 new Compound(MapFix.ordered_mapOfEntries(
@@ -238,7 +238,7 @@ public class AllMaterials {
                                 ))
                         )
                 ),
-                new MaterialProperties().set_color(0xFFEB94).set_hasAll(true).set_sprite(MaterialProperties.MaterialSprite.Shiny).set_tier(VoltageTier.ULV)
+                new MaterialProperties().set_color(0xFFEB94).set_hasAll(true).set_sprite(MaterialProperties.MaterialSprite.Shiny).set_tier(Tier.ULV)
         );
 
         TUNGSTEN_CARBIDE = new Material("tungsten_carbide", "Tungsten Carbide",
@@ -246,7 +246,7 @@ public class AllMaterials {
                         Map.entry(new Compound.ElementVal(Element.Tungsten), 1),
                         Map.entry(new Compound.ElementVal(Element.Carbon), 4)
                 )),
-                new MaterialProperties().set_color(0x1A1F2B).set_hasAll(true).set_tier(VoltageTier.IV)
+                new MaterialProperties().set_color(0x1A1F2B).set_hasAll(true).set_tier(Tier.IV)
         );
     }
 }

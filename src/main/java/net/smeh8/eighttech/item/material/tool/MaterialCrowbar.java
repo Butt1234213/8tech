@@ -9,6 +9,8 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
+import net.smeh8.eighttech.rendering.IGridHighlightable;
 import org.jetbrains.annotations.NotNull;
 
 import net.smeh8.eighttech.block.material.MaterialCasing;
@@ -23,11 +25,19 @@ public class MaterialCrowbar extends Item {
     public @NotNull InteractionResult useOn(@NotNull UseOnContext pContext) {
         Level level = pContext.getLevel();
         BlockPos position = pContext.getClickedPos();
-        Direction side = pContext.getClickedFace();
         BlockState clickedState = level.getBlockState(position);
         Player player = pContext.getPlayer();
 
         if (player != null && !player.isCrouching()) return super.useOn(pContext);
+
+        BlockHitResult hitResult = new BlockHitResult(
+                pContext.getClickLocation(),
+                pContext.getClickedFace(),
+                position,
+                pContext.isInside()
+        );
+        Direction side = IGridHighlightable.getGridDirection(hitResult, player);
+
 
         if (level.getBlockEntity(position) instanceof MaterialHull.Entity entity) {
             if (!level.isClientSide() && !entity.getOpenSide(side)) {

@@ -13,7 +13,6 @@ import com.tterrag.registrate.util.entry.BlockEntityEntry;
 import com.tterrag.registrate.util.entry.BlockEntry;
 import com.tterrag.registrate.util.entry.ItemEntry;
 import com.tterrag.registrate.util.entry.MenuEntry;
-import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeCategory;
@@ -48,7 +47,7 @@ import net.smeh8.eighttech.block.material.*;
 import net.smeh8.eighttech.item.material.*;
 import net.smeh8.eighttech.tags.EightTechTags;
 import net.smeh8.eighttech.tags.ForgeTags;
-import net.smeh8.eighttech.tier.VoltageTier;
+import net.smeh8.eighttech.tier.Tier;
 import net.smeh8.eighttech.utils.BlockOrItemVariant;
 import net.smeh8.eighttech.screen.material.hull.MaterialHullMenu;
 import net.smeh8.eighttech.screen.material.hull.MaterialHullScreen;
@@ -76,7 +75,7 @@ public class Material {
     // I tried to make a Map<BlockEntityEntry<?>> but it didn't work
     public BlockEntityEntry<MaterialHull.Entity> hullBlockEntity;
     public @Nullable MenuEntry<MaterialHullMenu> hullMenuRegistry;
-    public @Nullable Map<VoltageTier, MenuEntry<ScreenMenu>> screenMenuRegistry;
+    public @Nullable Map<Tier, MenuEntry<ScreenMenu>> screenMenuRegistry;
 
     public static ResourceKey<CreativeModeTab> ITEM_TAB_KEY = CreativeModeTabs.ITEM_TAB.getKey();
     public static ResourceKey<CreativeModeTab> BLOCK_TAB_KEY = CreativeModeTabs.BLOCK_TAB.getKey();
@@ -340,11 +339,11 @@ public class Material {
                     .register();
 
             this.screenMenuRegistry = new HashMap<>();
-            this.screenMenuRegistry.put(VoltageTier.ULV, EightTech.REGISTRATE.get()
+            this.screenMenuRegistry.put(Tier.ULV, EightTech.REGISTRATE.get()
                     .menu(
-                            this.name + "_hull_" + VoltageTier.ULV.name().toLowerCase(Locale.ROOT) + "_screen",
+                            this.name + "_hull_" + Tier.ULV.name().toLowerCase(Locale.ROOT) + "_screen",
                             (type, windowID, inv, buf) -> new ScreenMenu(type, windowID, inv, buf, this),
-                            () -> (ScreenMenu pMenu, Inventory inv, Component title) -> new ScreenScreen((ScreenMenu) pMenu, inv, title, VoltageTier.ULV)
+                            () -> (ScreenMenu pMenu, Inventory inv, Component title) -> new ScreenScreen((ScreenMenu) pMenu, inv, title, Tier.ULV)
                     )
                     .register()
             );
@@ -541,7 +540,7 @@ public class Material {
                         .save(provider, new ResourceLocation(EightTech.MOD_ID, this.name + "_ingot_from_block"));
             }
 
-            if (this.properties.tier == VoltageTier.ULV) {
+            if (this.properties.tier == Tier.ULV) {
                 if (this.properties.hasDust && this.properties.hasIngot && ((this.existingItemRegistries == null) || !(this.existingItemRegistries.containsKey("dust") && this.existingItemRegistries.containsKey("ingot")))) {
                     Item dust = ((this.existingItemRegistries != null) && this.existingItemRegistries.containsKey("dust")) ? this.existingItemRegistries.get("dust").get() : this.itemRegistries.get("dust").get();
                     new ProcessingRecipeBuilder<>(MillingRecipe::new, new ResourceLocation(EightTech.MOD_ID, "ulv_" + this.name + "_dust_from_ingot"))

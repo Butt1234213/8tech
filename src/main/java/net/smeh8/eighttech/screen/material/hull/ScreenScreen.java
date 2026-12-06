@@ -9,13 +9,13 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 import net.smeh8.eighttech.EightTech;
-import net.smeh8.eighttech.tier.VoltageTier;
+import net.smeh8.eighttech.tier.Tier;
 import org.jetbrains.annotations.NotNull;
 
 public class ScreenScreen extends AbstractContainerScreen<ScreenMenu> {
     private final ResourceLocation texture;
 
-    public ScreenScreen(ScreenMenu pMenu, Inventory pPlayerInventory, Component pTitle, VoltageTier tier) {
+    public ScreenScreen(ScreenMenu pMenu, Inventory pPlayerInventory, Component pTitle, Tier tier) {
         super(pMenu, pPlayerInventory, pTitle);
 
         this.texture = switch (tier) {

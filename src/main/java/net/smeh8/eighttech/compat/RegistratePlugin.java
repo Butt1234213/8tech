@@ -1,7 +1,10 @@
 package net.smeh8.eighttech.compat;
 
+import com.simibubi.create.Create;
 import com.simibubi.create.foundation.data.CreateRegistrate;
+import com.simibubi.create.foundation.ponder.CreatePonderPlugin;
 import com.tterrag.registrate.providers.ProviderType;
+import net.createmod.ponder.foundation.PonderIndex;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
@@ -11,6 +14,8 @@ import net.minecraftforge.eventbus.api.IEventBus;
 
 import net.smeh8.eighttech.EightTech;
 import net.smeh8.eighttech.tags.ForgeTags;
+
+import java.util.function.BiConsumer;
 
 public class RegistratePlugin {
     public static void init(CreateRegistrate registrate, IEventBus eventBus) {
@@ -33,7 +38,9 @@ public class RegistratePlugin {
         registrate.addRawLang("direction.eighttech.up", "Up");
         registrate.addRawLang("direction.eighttech.down", "Down");
     }
+
     public static void addExistingTags(CreateRegistrate registrate) {
+        //for some reason glowstone blocks aren't given tags sooo
         registrate.addDataGenerator(ProviderType.ITEM_TAGS, provider -> {
             provider.addTag(ForgeTags.STORAGE_BLOCKS_ITEM)
                     .add(Items.GLOWSTONE);

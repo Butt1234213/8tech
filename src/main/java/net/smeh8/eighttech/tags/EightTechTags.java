@@ -6,7 +6,7 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 
-import net.smeh8.eighttech.tier.VoltageTier;
+import net.smeh8.eighttech.tier.Tier;
 import net.smeh8.eighttech.tier.VoltageTiers;
 
 import java.util.Locale;
@@ -26,7 +26,7 @@ public class EightTechTags {
             new ResourceLocation("eighttech", "crowbar")
     );
 
-    public static TagKey<Block> block_tier_material(VoltageTier tier) {
+    public static TagKey<Block> block_tier_material(Tier tier) {
         String tierName = String.valueOf(VoltageTiers.VOLTAGE_TIER_INDEX.get(tier)).toLowerCase(Locale.ROOT);
         return TagKey.create(
                 Registries.BLOCK,
@@ -34,7 +34,7 @@ public class EightTechTags {
         );
     }
 
-    public static TagKey<Item> item_tier_material(VoltageTier tier) {
+    public static TagKey<Item> item_tier_material(Tier tier) {
         String tierName = String.valueOf(VoltageTiers.VOLTAGE_TIER_INDEX.get(tier)).toLowerCase(Locale.ROOT);
         return TagKey.create(
                 Registries.ITEM,

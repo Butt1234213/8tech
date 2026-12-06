@@ -1,52 +1,52 @@
-[01Dec2026 23:30:26.086] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\baron\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.12, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, eighttech, --all, --output, C:\Users\baron\8tech\src\generated\resources, --existing, C:\Users\baron\8tech\src\main\resources]
-[01Dec2026 23:30:26.097] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.12 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[01Dec2026 23:30:26.372] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[01Dec2026 23:30:26.480] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/baron/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
-[01Dec2026 23:30:27.158] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.12\f6b9f7f45e33548b47f78d9f54c7b4eb1e94e9bd\javafmllanguage-1.20.1-47.3.12.jar is missing mods.toml file
-[01Dec2026 23:30:27.164] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.12\81de74e1180787af25604b6ecb3728fc485bd3c7\lowcodelanguage-1.20.1-47.3.12.jar is missing mods.toml file
-[01Dec2026 23:30:27.169] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.12\1ff4ed058e0774b82d8da352d9e051e6d2a154eb\mclanguage-1.20.1-47.3.12.jar is missing mods.toml file
-[01Dec2026 23:30:27.173] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.12\9a4d9f99e106aa2358cdbe6777921855d353371\fmlcore-1.20.1-47.3.12.jar is missing mods.toml file
-[01Dec2026 23:30:27.561] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: flywheel. Using Mod File: C:\Users\baron\.gradle\caches\forge_gradle\deobf_dependencies\dev\engine-room\flywheel\flywheel-forge-1.20.1\1.0.6-285_mapped_parchment_2023.09.03-1.20.1\flywheel-forge-1.20.1-1.0.6-285_mapped_parchment_2023.09.03-1.20.1.jar
-[01Dec2026 23:30:27.561] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: ponder. Using Mod File: C:\Users\baron\.gradle\caches\forge_gradle\deobf_dependencies\net\createmod\ponder\Ponder-Forge-1.20.1\1.0.92_mapped_parchment_2023.09.03-1.20.1\Ponder-Forge-1.20.1-1.0.92_mapped_parchment_2023.09.03-1.20.1.jar
-[01Dec2026 23:30:27.561] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 4 dependencies adding them to mods collection
-[01Dec2026 23:30:33.413] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[01Dec2026 23:30:33.449] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\baron\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, eighttech, --all, --output, C:\Users\baron\8tech\src\generated\resources, --existing, C:\Users\baron\8tech\src\main\resources]
-[01Dec2026 23:30:34.503] [main/INFO] [mixin/]: Remapping refMap backend-flywheel.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
-[01Dec2026 23:30:34.506] [main/INFO] [mixin/]: Remapping refMap flywheel.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
-[01Dec2026 23:30:34.508] [main/INFO] [mixin/]: Remapping refMap flywheel.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
-[01Dec2026 23:30:34.510] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
-[01Dec2026 23:30:34.511] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
-[01Dec2026 23:30:34.515] [main/INFO] [mixin/]: Remapping refMap create.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
-[01Dec2026 23:30:36.559] [main/WARN] [mixin/]: Error loading class: xaero/map/gui/GuiMap (java.lang.ClassNotFoundException: xaero.map.gui.GuiMap)
-[01Dec2026 23:30:36.560] [main/WARN] [mixin/]: @Mixin target xaero.map.gui.GuiMap was not found create.mixins.json:compat.xaeros.XaeroFullscreenMapAccessor
-[01Dec2026 23:30:36.566] [main/WARN] [mixin/]: Error loading class: xaero/map/gui/GuiMap (java.lang.ClassNotFoundException: xaero.map.gui.GuiMap)
-[01Dec2026 23:30:36.566] [main/WARN] [mixin/]: @Mixin target xaero.map.gui.GuiMap was not found create.mixins.json:compat.xaeros.XaeroFullscreenMapMixin
-[01Dec2026 23:30:37.466] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [eighttech]
-[01Dec2026 23:30:37.499] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
-[01Dec2026 23:30:45.987] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: Initializing 8tech's Registrate instance
-[01Dec2026 23:30:46.006] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 588124239141029c5321afd38d20c2eaf872b32b
-[01Dec2026 23:30:46.044] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.12, for MC 1.20.1 with MCP 20230612.114412
-[01Dec2026 23:30:46.048] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.12 Initialized
-[01Dec2026 23:30:46.930] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Test Material
-[01Dec2026 23:30:47.128] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Test Color Material
-[01Dec2026 23:30:47.688] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Iron with existing item/block entries
-[01Dec2026 23:30:47.699] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Copper with existing item/block entries
-[01Dec2026 23:30:47.705] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Tin
-[01Dec2026 23:30:47.723] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[01Dec2026 23:30:47.731] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.794 milliseconds
-[01Dec2026 23:30:48.472] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Zinc with existing item/block entries
-[01Dec2026 23:30:48.474] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Nickel
-[01Dec2026 23:30:48.476] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Lead
-[01Dec2026 23:30:48.477] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Silver
-[01Dec2026 23:30:48.480] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Gold with existing item/block entries
-[01Dec2026 23:30:48.482] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Redstone with existing item/block entries
-[01Dec2026 23:30:48.482] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Glowstone with existing item/block entries
-[01Dec2026 23:30:48.482] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Bronze
-[01Dec2026 23:30:48.485] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Brass with existing item/block entries
-[01Dec2026 23:30:48.486] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Tungsten Carbide
-[01Dec2026 23:30:51.289] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/baron/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[01Dec2026 23:30:51.290] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/baron/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[01Dec2026 23:30:51.597] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registrate Provider for eighttech [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
-[01Dec2026 23:30:51.883] [main/INFO] [net.minecraft.data.DataGenerator/]: Registrate Provider for eighttech [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider] finished after 285 ms
-[01Dec2026 23:30:51.883] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 286 ms
-[01Dec2026 23:30:51.915] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 633, old count: 633, new count: 634, removed stale: 0, written: 0
+[05Dec2026 23:55:52.817] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\baron\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.12, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, eighttech, --all, --output, C:\Users\baron\8tech\src\generated\resources, --existing, C:\Users\baron\8tech\src\main\resources]
+[05Dec2026 23:55:52.831] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.12 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[05Dec2026 23:55:53.073] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[05Dec2026 23:55:53.172] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/baron/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[05Dec2026 23:55:54.087] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.12\f6b9f7f45e33548b47f78d9f54c7b4eb1e94e9bd\javafmllanguage-1.20.1-47.3.12.jar is missing mods.toml file
+[05Dec2026 23:55:54.093] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.12\81de74e1180787af25604b6ecb3728fc485bd3c7\lowcodelanguage-1.20.1-47.3.12.jar is missing mods.toml file
+[05Dec2026 23:55:54.097] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.12\1ff4ed058e0774b82d8da352d9e051e6d2a154eb\mclanguage-1.20.1-47.3.12.jar is missing mods.toml file
+[05Dec2026 23:55:54.103] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\baron\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.12\9a4d9f99e106aa2358cdbe6777921855d353371\fmlcore-1.20.1-47.3.12.jar is missing mods.toml file
+[05Dec2026 23:55:54.564] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: flywheel. Using Mod File: C:\Users\baron\.gradle\caches\forge_gradle\deobf_dependencies\dev\engine-room\flywheel\flywheel-forge-1.20.1\1.0.6-285_mapped_parchment_2023.09.03-1.20.1\flywheel-forge-1.20.1-1.0.6-285_mapped_parchment_2023.09.03-1.20.1.jar
+[05Dec2026 23:55:54.565] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: ponder. Using Mod File: C:\Users\baron\.gradle\caches\forge_gradle\deobf_dependencies\net\createmod\ponder\Ponder-Forge-1.20.1\1.0.92_mapped_parchment_2023.09.03-1.20.1\Ponder-Forge-1.20.1-1.0.92_mapped_parchment_2023.09.03-1.20.1.jar
+[05Dec2026 23:55:54.565] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 4 dependencies adding them to mods collection
+[05Dec2026 23:56:00.518] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[05Dec2026 23:56:00.568] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\baron\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, eighttech, --all, --output, C:\Users\baron\8tech\src\generated\resources, --existing, C:\Users\baron\8tech\src\main\resources]
+[05Dec2026 23:56:01.764] [main/INFO] [mixin/]: Remapping refMap backend-flywheel.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
+[05Dec2026 23:56:01.767] [main/INFO] [mixin/]: Remapping refMap flywheel.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
+[05Dec2026 23:56:01.769] [main/INFO] [mixin/]: Remapping refMap flywheel.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
+[05Dec2026 23:56:01.770] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
+[05Dec2026 23:56:01.772] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
+[05Dec2026 23:56:01.776] [main/INFO] [mixin/]: Remapping refMap create.refmap.json using C:\Users\baron\8tech\build\createSrgToMcp\output.srg
+[05Dec2026 23:56:03.967] [main/WARN] [mixin/]: Error loading class: xaero/map/gui/GuiMap (java.lang.ClassNotFoundException: xaero.map.gui.GuiMap)
+[05Dec2026 23:56:03.971] [main/WARN] [mixin/]: @Mixin target xaero.map.gui.GuiMap was not found create.mixins.json:compat.xaeros.XaeroFullscreenMapAccessor
+[05Dec2026 23:56:03.983] [main/WARN] [mixin/]: Error loading class: xaero/map/gui/GuiMap (java.lang.ClassNotFoundException: xaero.map.gui.GuiMap)
+[05Dec2026 23:56:03.985] [main/WARN] [mixin/]: @Mixin target xaero.map.gui.GuiMap was not found create.mixins.json:compat.xaeros.XaeroFullscreenMapMixin
+[05Dec2026 23:56:05.195] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [eighttech]
+[05Dec2026 23:56:05.200] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[05Dec2026 23:56:12.146] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: Initializing 8tech's Registrate instance
+[05Dec2026 23:56:12.147] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 588124239141029c5321afd38d20c2eaf872b32b
+[05Dec2026 23:56:12.229] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.12, for MC 1.20.1 with MCP 20230612.114412
+[05Dec2026 23:56:12.233] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.12 Initialized
+[05Dec2026 23:56:12.929] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Test Material
+[05Dec2026 23:56:12.977] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Test Color Material
+[05Dec2026 23:56:13.179] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Iron with existing item/block entries
+[05Dec2026 23:56:13.185] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Copper with existing item/block entries
+[05Dec2026 23:56:13.187] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Tin
+[05Dec2026 23:56:13.200] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[05Dec2026 23:56:13.207] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.028 milliseconds
+[05Dec2026 23:56:13.712] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Zinc with existing item/block entries
+[05Dec2026 23:56:13.713] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Nickel
+[05Dec2026 23:56:13.714] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Lead
+[05Dec2026 23:56:13.715] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Silver
+[05Dec2026 23:56:13.716] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Gold with existing item/block entries
+[05Dec2026 23:56:13.718] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Redstone with existing item/block entries
+[05Dec2026 23:56:13.719] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Glowstone with existing item/block entries
+[05Dec2026 23:56:13.719] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Bronze
+[05Dec2026 23:56:13.720] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Brass with existing item/block entries
+[05Dec2026 23:56:13.720] [modloading-worker-0/INFO] [net.smeh8.eighttech.EightTech/]: 8tech: Registering material Tungsten Carbide
+[05Dec2026 23:56:18.371] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/baron/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[05Dec2026 23:56:18.372] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/baron/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[05Dec2026 23:56:19.185] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registrate Provider for eighttech [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+[05Dec2026 23:56:20.406] [main/INFO] [net.minecraft.data.DataGenerator/]: Registrate Provider for eighttech [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider] finished after 1219 ms
+[05Dec2026 23:56:20.406] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 1220 ms
+[05Dec2026 23:56:20.488] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 633, old count: 633, new count: 634, removed stale: 0, written: 0

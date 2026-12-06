@@ -2,24 +2,23 @@ package net.smeh8.eighttech.tier;
 
 import java.util.Map;
 
-import static net.smeh8.eighttech.tier.VoltageTier.*;
 
 public class VoltageTiers {
-    public static final Map<VoltageTier, String> VOLTAGE_TIER_INDEX = Map.ofEntries(
-            Map.entry(ULV, "ULV"),
-            Map.entry(LV, "LV"),
-            Map.entry(MV, "MV"),
-            Map.entry(HV, "HV"),
-            Map.entry(EV, "EV"),
-            Map.entry(IV, "IV"),
-            Map.entry(LuV, "LuV"),
-            Map.entry(ZPM, "ZPM"),
-            Map.entry(UV, "UV"),
-            Map.entry(UHV, "UHV"),
-            Map.entry(UEV, "UEV"),
-            Map.entry(UIV, "UIV"),
-            Map.entry(UXV, "UXV"),
-            Map.entry(OpV, "OPV"),
-            Map.entry(MAX, "MAX")
+    public static final Map<Tier, String> VOLTAGE_TIER_INDEX = Map.ofEntries(
+            Map.entry(Tier.ULV, "ULV"),
+            Map.entry(Tier.LV, "LV"),
+            Map.entry(Tier.MV, "MV"),
+            Map.entry(Tier.HV, "HV"),
+            Map.entry(Tier.EV, "EV"),
+            Map.entry(Tier.IV, "IV"),
+            Map.entry(Tier.LuV, "LuV"),
+            Map.entry(Tier.ZPM, "ZPM"),
+            Map.entry(Tier.UV, "UV"),
+            Map.entry(Tier.UHV, "UHV"),
+            Map.entry(Tier.UEV, "UEV"),
+            Map.entry(Tier.UIV, "UIV"),
+            Map.entry(Tier.UXV, "UXV"),
+            Map.entry(Tier.OpV, "OPV"),
+            Map.entry(Tier.MAX, "MAX")
     );
 }

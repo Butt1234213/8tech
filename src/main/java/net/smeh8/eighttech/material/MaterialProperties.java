@@ -1,10 +1,10 @@
 package net.smeh8.eighttech.material;
 
-import net.smeh8.eighttech.tier.VoltageTier;
+import net.smeh8.eighttech.tier.Tier;
 
 public class MaterialProperties {
-    public VoltageTier tier;
-    public MaterialProperties set_tier(VoltageTier value) {
+    public Tier tier;
+    public MaterialProperties set_tier(Tier value) {
         this.tier = value;
         return this;
     }
@@ -146,7 +146,7 @@ public class MaterialProperties {
     }
 
     public MaterialProperties() {
-        this.tier = VoltageTier.ULV;
+        this.tier = Tier.ULV;
 
         this.color = 0xFFFFFF;
         this.sprite = MaterialSprite.Dull;
