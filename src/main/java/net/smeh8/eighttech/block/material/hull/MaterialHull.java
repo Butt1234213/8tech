@@ -441,18 +441,23 @@ public class MaterialHull extends BaseEntityBlock implements IWrenchable, IBE<Ma
         }
 
         public boolean hasGlassPaneOnSide(Direction side) {
-            for (int i = 0; i < getInventoryForSide(side).getSlots(); i++) {
-                ItemStack stack = getInventoryForSide(side).getStackInSlot(i);
-                if (!stack.isEmpty() && stack.is(Items.GLASS_PANE)) return true;
-            }
-            return false;
+            if (!this.getOpenSide(side)) return false;
+
+            ItemStack stack = getInventoryForSide(side).getStackInSlot(0);
+            return !stack.isEmpty() && stack.is(Items.GLASS_PANE);
         }
         public boolean hasScreenOnSide(Direction side) {
-            for (int i = 0; i < getInventoryForSide(side).getSlots(); i++) {
-                ItemStack stack = getInventoryForSide(side).getStackInSlot(i);
-                if (!stack.isEmpty() && stack.is(AllItems.ULV_SCREEN.get())) return true;
-            }
-            return false;
+            if (!this.getOpenSide(side)) return false;
+
+            ItemStack stack = getInventoryForSide(side).getStackInSlot(0);
+            return !stack.isEmpty() && stack.is(AllItems.ULV_SCREEN.get());
+        }
+
+        public boolean getFullyOpenSide(Direction side) {
+            if (!this.getOpenSide(side)) return false;
+
+            ItemStack stack = getInventoryForSide(side).getStackInSlot(0);
+            return stack.isEmpty();
         }
 
         public Material getMaterial() {

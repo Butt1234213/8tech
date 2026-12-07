@@ -136,7 +136,7 @@ public class EncasedHull {
         return InteractionResult.sidedSuccess(level.isClientSide);
     }
 
-    public static BlockState updateConnections(BlockState state, Direction dir, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+    public static BlockState updateConnections(BlockState state, Direction side, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
         if (level.isClientSide() || !(level.getBlockEntity(pos) instanceof MaterialHull.Entity hullBe)) {
             return state;
         }
@@ -148,9 +148,9 @@ public class EncasedHull {
         }
 
         EnumSet<Direction> updatedConnections = hullBe.getPipeConnectionsCopy();
-        boolean connected = canConnectTo(encased, level, pos, dir, neighborState, neighborPos);
+        boolean connected = canConnectTo(encased, level, pos, side, neighborState, neighborPos);
 
-        boolean changed = connected ? updatedConnections.add(dir) : updatedConnections.remove(dir);
+        boolean changed = (connected ? updatedConnections.add(side) : updatedConnections.remove(side)) && hullBe.getFullyOpenSide(side);
         if (changed) {
             hullBe.setPipeConnections(updatedConnections);
             if (level instanceof Level realLevel && encased == MaterialHull.HullProperties.EncasedState.ULV_FLUID_PIPE) {
@@ -173,26 +173,26 @@ public class EncasedHull {
         }
 
         EnumSet<Direction> newConnections = EnumSet.noneOf(Direction.class);
-        for (Direction dir : Direction.values()) {
-            BlockPos neighborPos = pos.relative(dir);
+        for (Direction d : Direction.values()) {
+            BlockPos neighborPos = pos.relative(d);
             BlockState neighborState = level.getBlockState(neighborPos);
-            if (canConnectTo(encased, level, pos, dir, neighborState, neighborPos)) {
-                newConnections.add(dir);
+            if (canConnectTo(encased, level, pos, d, neighborState, neighborPos)) {
+                newConnections.add(d);
             }
         }
         hullBe.setPipeConnections(newConnections);
     }
 
-    private static boolean canConnectTo(MaterialHull.HullProperties.EncasedState encased, BlockAndTintGetter level, BlockPos pos, Direction dir, BlockState neighborState, BlockPos neighborPos) {
+    private static boolean canConnectTo(MaterialHull.HullProperties.EncasedState encased, BlockAndTintGetter level, BlockPos pos, Direction side, BlockState neighborState, BlockPos neighborPos) {
         if (encased == MaterialHull.HullProperties.EncasedState.ULV_FLUID_PIPE) {
             if (FluidPipeBlock.isPipe(neighborState) || AllBlocks.MECHANICAL_PUMP.has(neighborState)) {
                 return true;
-            }
-            if (neighborState.getBlock() instanceof MaterialHull && neighborState.getValue(ENCASED) == MaterialHull.HullProperties.EncasedState.ULV_FLUID_PIPE) {
+            } else if (neighborState.getBlock() instanceof MaterialHull && neighborState.getValue(ENCASED) == MaterialHull.HullProperties.EncasedState.ULV_FLUID_PIPE) {
                 return true;
             }
+
             var be = level.getBlockEntity(neighborPos);
-            return be != null && be.getCapability(ForgeCapabilities.FLUID_HANDLER, dir.getOpposite()).isPresent();
+            return be != null && be.getCapability(ForgeCapabilities.FLUID_HANDLER, side.getOpposite()).isPresent();
         }
         return false;
     }
@@ -213,7 +213,7 @@ public class EncasedHull {
 
     public static IEncasedModule createModule(MaterialHull.HullProperties.EncasedState state, MaterialHull.Entity be) {
         return switch (state) {
-            case ULV_FLUID_PIPE -> new CreateFluidPipeModule();
+            case ULV_FLUID_PIPE -> new ULVFluidPipeModule();
             default -> IEncasedModule.EMPTY;
         };
     }
@@ -238,7 +238,7 @@ public class EncasedHull {
         }
     }
 
-    private static class CreateFluidPipeModule implements IEncasedModule {
+    private static class ULVFluidPipeModule implements IEncasedModule {
         @Override
         public MaterialHull.HullProperties.EncasedState getType() {
             return MaterialHull.HullProperties.EncasedState.ULV_FLUID_PIPE;
